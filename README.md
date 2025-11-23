@@ -1,3 +1,49 @@
+# Gif Quest 🎞️  
+A fast and responsive GIF search application built with **React + TypeScript + Vite**.  
+Users can search any keyword and instantly browse through GIFs fetched from an external API.
+
+---
+
+## 🚀 Live Demo  
+vel-emojiquest.netlify.app
+
+
+---
+
+## ✨ Features  
+- 🔍 **Instant GIF Search**  
+  Search for any emotion, reaction, or keyword.
+
+- ⚡ **Super Fast UI**  
+  Powered by Vite + React + TypeScript for a smooth experience.
+
+- 📱 **Fully Responsive Design**  
+  Works perfectly on desktop and mobile.
+
+- 🎨 **Clean Grid Layout**  
+  GIFs are displayed in a neat, modern grid.
+
+---
+
+## 🛠️ Tech Stack  
+- **Frontend:** React + TypeScript  
+- **Build Tool:** Vite  
+- **API:** Giphy / Tenor (replace with what you used)  
+- **Styling:** CSS / Tailwind / Styled-Components (mention what your app uses)
+
+---
+
+## 📥 Installation & Setup
+
+Clone the repository:
+
+bash
+git clone https://github.com/your-username/gif-quest.git
+cd gif-quest
+
+
+----
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
