@@ -5,7 +5,7 @@ Users can search any keyword and instantly browse through GIFs fetched from an e
 ---
 
 ## 🚀 Live Demo  
- [Demo](vel-emojiquest.netlify.app)
+ [Demo](https://vel-emojiquest.netlify.app/)
 
 
 ---
